@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Clean, medical, trustworthy palette */
+  --background: 210 20% 98%;
+  --foreground: 222 47% 11%;
+  
+  /* Primary: Soft Teal/Green - calming */
+  --primary: 172 40% 45%; 
+  --primary-foreground: 0 0% 100%;
+  
+  /* Secondary: Soft Gray-Blue */
+  --secondary: 210 20% 96%;
+  --secondary-foreground: 222 47% 11%;
+  
+  /* Accent: Warm Coral */
+  --accent: 10 70% 65%;
+  --accent-foreground: 0 0% 100%;
+  
+  /* Status Colors */
+  --success: 150 40% 50%;
+  --warning: 35 90% 60%;
+  --destructive: 0 84% 60%;
+  
+  --muted: 210 20% 90%;
+  --muted-foreground: 215 16% 47%;
+  
+  --border: 214 20% 90%;
+  --input: 214 20% 90%;
+  --ring: 172 40% 45%;
+  
+  --radius: 1rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Noto Sans KR', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Jua', sans-serif; /* Friendly display font */
+    @apply tracking-tight;
+  }
+  
+  /* Mobile optimization: prevent pull-to-refresh on custom scroll areas if needed */
+  html, body {
+    overscroll-behavior-y: none;
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-md border border-white/50 shadow-xl;
+}
+
+.input-mobile {
+  @apply h-14 text-lg px-4 rounded-xl border-2 border-border bg-white transition-all duration-200 focus:border-primary focus:ring-4 focus:ring-primary/10 outline-none;
+}
+
+.btn-mobile {
+  @apply h-14 text-lg font-bold rounded-xl shadow-lg transition-all duration-200 active:scale-[0.98];
+}

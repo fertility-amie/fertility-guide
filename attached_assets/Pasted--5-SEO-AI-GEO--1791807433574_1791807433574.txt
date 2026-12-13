@@ -1,0 +1,60 @@
+내 웹사이트는 임신 준비부터 고난도 시술까지 5단계 체계적인 임신 가이드를 제공하는 사이트야.
+각 단계별 타깃 환자가 검색(SEO)과 AI 질의(GEO)를 통해 정확히 유입될 수 있도록 메인 HTML 파일의 <head> 태그를 아래와 같이 업데이트해줘.
+
+1. 메타태그(Title, Description, Keywords, OG) 설정:
+- <title>임신 준비·시술 단계별 맞춤 가이드 | AMH 검사·TI·IUI·IVF·PGT-A</title>
+- <meta name="description" content="나이·AMH별 상태 확인부터 필수 산전검사, 영양·생활관리, 단계별 임신시도(자연배란·인공수정·시험관아기), PGT-A 배아 염색체 검사까지. 현직 산부인과 난임전문의의 단계별 가이드.">
+- <meta name="keywords" content="임신준비, 나이별임신, AMH 수치, 산전검사 체크리스트, 배란일계산, 엽산 복용법, 자연임신 TI, 인공수정 IUI, 시험관아기 IVF, PGT-A, 착상전유전검사, 배아염색체검사, 난임병원 첫방문">
+- Open Graph 태그 (og:title, og:description)도 위의 제목과 설명으로 동일하게 갱신해줘.
+
+2. GEO(AI 검색) 및 검색엔진용 JSON-LD 구조화 데이터 추가 (5단계 여정 마크업):
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "단계별 맞춤 임신 및 가임력 가이드 (Pregnancy & Fertility Journey Guide)",
+  "description": "임신 준비 전 상태 확인부터 산전검사, 생활관리, 단계별 시술(TI/IUI/IVF), PGT-A까지 아우르는 전문 의료 가이드",
+  "audience": {
+    "@type": "MedicalAudience",
+    "audienceType": "Patient"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "임신 준비 전 현재 상태 확인",
+        "description": "여성/남성 나이 및 AMH 난소예비능 수치별 임신 준비 기준과 접근법"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "임신 준비 필수 검사 안내",
+        "description": "보건소 산전검사와 난임병원 정밀 가임력 검사 항목 및 수치 해석 가이드"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "임신 준비 생활 및 영양 관리",
+        "description": "엽산·비타민D·항산화제 섭취 가이드, 체중 및 생활습관 교정"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "단계별 임신시도 방법 (TI / IUI / IVF)",
+        "description": "자연임신 시도(TI), 인공수정(IUI), 시험관아기(IVF) 적응증과 단계별 진행 절차"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "배아 염색체 검사 (PGT-A) 안내",
+        "description": "착상 전 배아 유전선별검사(PGT-A) 추천 대상, 정상 배아 선별 기준과 기대 효과"
+      }
+    ]
+  }
+}
+</script>
+
+중요: 기존에 등록되어 있는 네이버 소유확인 태그(naver-site-verification)와 구글 소유확인 태그(google-site-verification)는 절대로 지우거나 변경하지 말고 그대로 유지해줘.
+수정 후 프로덕션 빌드 및 배포를 실행해줘.
